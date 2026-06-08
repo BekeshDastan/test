@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GREEN-API Test Page</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header><h1>GREEN-API Tester</h1></header>
+    <main>
+      <section class="left">
+        <div class="group">
+          <label>API URL</label>
+          <input id="apiUrl" value="https://api.green-api.com" />
+        </div>
+        <div class="group">
+          <label>idInstance</label>
+          <input id="idInstance" placeholder="Введите idInstance" />
+        </div>
+        <div class="group">
+          <label>apiTokenInstance</label>
+          <input id="apiTokenInstance" placeholder="Введите apiTokenInstance" />
+        </div>
+
+        <div class="buttons">
+          <button id="btnGetSettings">getSettings</button>
+          <button id="btnGetState">getStateInstance</button>
+        </div>
+
+        <hr />
+
+        <h3>Send Message</h3>
+        <div class="group">
+          <label>chatId</label>
+          <input id="msgChatId" placeholder="123456789@c.us" />
+        </div>
+        <div class="group">
+          <label>message</label>
+          <textarea id="msgText" rows="4" placeholder="Текст сообщения"></textarea>
+        </div>
+        <div class="buttons">
+          <button id="btnSendMessage">sendMessage</button>
+        </div>
+
+        <hr />
+
+        <h3>Send File By URL</h3>
+        <div class="group">
+          <label>chatId</label>
+          <input id="fileChatId" placeholder="123456789@c.us" />
+        </div>
+        <div class="group">
+          <label>urlFile</label>
+          <input id="urlFile" placeholder="https://.../image.jpg" />
+        </div>
+        <div class="group">
+          <label>fileName</label>
+          <input id="fileName" placeholder="picture.jpg" />
+        </div>
+        <div class="group">
+          <label>caption (optional)</label>
+          <input id="caption" placeholder="Подпись" />
+        </div>
+        <div class="buttons">
+          <button id="btnSendFile">sendFileByUrl</button>
+        </div>
+
+        <hr />
+        <div class="group small">
+          <label><input type="checkbox" id="useProxy" /> Use local proxy (for CORS)</label>
+        </div>
+
+      </section>
+      <section class="right">
+        <div class="resp-header"><strong>Ответ:</strong>
+          <div class="resp-actions">
+            <button id="btnClear">Очистить</button>
+            <button id="btnCopy">Копировать</button>
+          </div>
+        </div>
+        <textarea id="response" readonly></textarea>
+      </section>
+    </main>
+    <footer>Внимание: не публикуйте ваш apiTokenInstance в публичных репозиториях.</footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

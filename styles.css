@@ -1,0 +1,151 @@
+
+:root {
+    --gap: 18px;
+    --left-w: 360px;
+    --bg: #f7f9fb
+}
+
+* {
+    box-sizing: border-box;
+    font-family: Inter, Segoe UI, Arial, sans-serif
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: #222
+}
+
+.container {
+    max-width: 1100px;
+    margin: 28px auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, .06);
+    overflow: hidden
+}
+
+header {
+    padding: 18px 24px;
+    border-bottom: 1px solid #eee
+}
+
+header h1 {
+    margin: 0;
+    font-size: 18px
+}
+
+main {
+    display: flex
+}
+
+.left {
+    width: var(--left-w);
+    padding: 18px;
+    border-right: 1px solid #eee
+}
+
+.right {
+    flex: 1;
+    padding: 18px
+}
+
+.group {
+    margin-bottom: 12px
+}
+
+.group label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 6px;
+    color: #444
+}
+
+.group input,
+.group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: #fafafa
+}
+
+.group.small input {
+    display: inline-block;
+    width: auto
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin: 10px 0
+}
+
+button {
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    padding: 10px 12px;
+    border-radius: 6px;
+    cursor: pointer
+}
+
+button:disabled {
+    opacity: .6;
+    cursor: not-allowed
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #f0f0f0;
+    margin: 12px 0
+}
+
+.resp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px
+}
+
+.resp-actions button {
+    background: #666
+}
+
+#response {
+    height: 520px;
+    padding: 12px;
+    font-family: monospace;
+    white-space: pre-wrap
+}
+
+footer {
+    padding: 10px 18px;
+    border-top: 1px solid #eee;
+    font-size: 13px;
+    color: #666
+}
+
+@media(max-width:900px) {
+    .container {
+        margin: 10px
+    }
+
+    main {
+        flex-direction: column
+    }
+
+    .left {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid #eee
+    }
+
+    .right {
+        padding: 12px
+    }
+
+    #response {
+        height: 300px
+    }
+}
